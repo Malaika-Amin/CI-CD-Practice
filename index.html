@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>هابي هيف | مركز وحضانة الأطفال</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <img src="/images/logo.png" alt="شعار هابي هيف">
+        <div class="logo-text">
+          <span class="brand-name">هابي هيف</span>
+          <span class="brand-sub">حضانة ومركز أطفال</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#" class="active">الرئيسية</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#programs">برامجنا</a></li>
+          <li><a href="#features">مميزاتنا</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0500000000" class="phone-link" dir="ltr">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>050 000 0000</span>
+        </a>
+        <a href="#contact" class="btn-primary">سجّل طفلك الآن</a>
+        <button class="mobile-toggle" aria-label="القائمة" onclick="toggleMobileMenu()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>مرحباً بكم في عالم الطفولة السعيد</span>
+          </div>
+          <h1>نرعى خطواتهم الأولى <span>بحبٍّ وشغف</span></h1>
+          <p>في حضانة هابي هيف، نوفر بيئة تعليمية آمنة ومحفّزة تجمع بين اللعب الهادف والرعاية المتكاملة، لنصنع لطفلك بداية مشرقة تنمي فضوله وإبداعه.</p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn-primary">احجز جولة تعريفية</a>
+            <a href="#programs" class="btn-secondary">اكتشف برامجنا</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon pink">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </span>
+              <span>رعاية شاملة وآمنة</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon green">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </span>
+              <span>تعلّم باللعب والمرح</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon sky">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              </span>
+              <span>كادر تربوي متخصص</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="/images/hero.jpg" alt="حضانة هابي هيف">
+            <div class="floating-card top-card">
+              <span class="card-icon orange-soft">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+              </span>
+              <div>
+                <strong>أنشطة إبداعية</strong>
+                <small>تنمية المهارات الحسية</small>
+              </div>
+            </div>
+            <div class="floating-card bottom-card">
+              <span class="card-icon green-soft">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+              </span>
+              <div>
+                <strong>بيئة آمنة ١٠٠٪</strong>
+                <small>إشراف مستمر وعناية فائقة</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hours-bar">
+          <div class="hours-details">
+            <div class="hours-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div>
+              <h3>ساعات العمل والاستقبال</h3>
+              <p>من الأحد إلى الخميس: ٦:٣٠ صباحاً – ٥:٠٠ مساءً (مع توفر خيارات الضيافة المرنة)</p>
+            </div>
+          </div>
+          <a href="#contact" class="btn-hours">استفسر عن الباقات</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-card">
+            <img src="/images/about.jpg" alt="عن حضانة هابي هيف">
+            <div class="experience-badge">
+              <span class="exp-number">+٥</span>
+              <span class="exp-text">سنوات من العطاء والرعاية</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag">من نحن</span>
+          <h2>بيئة دافئة تحتضن <span>فضول طفلك وإبداعه</span></h2>
+          <p>في حضانة هابي هيف، نؤمن بأن السنوات الأولى هي الأساس لبناء شخصية الطفل وتنمية مهاراته. صممنا مساحاتنا بعناية لتكون امتداداً لبيته الثاني، حيث يجد الأمان، الاهتمام الفردي، والتعلم القائم على الاستكشاف والمرح.</p>
+
+          <div class="about-features">
+            <div class="about-feature-item">
+              <div class="feature-icon sky">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <div>
+                <h4>كادر تربوي مؤهل</h4>
+                <p>مربيات ومعلمات متخصصات في الطفولة المبكرة لتقديم رعاية حانية ومستمرة.</p>
+              </div>
+            </div>
+
+            <div class="about-feature-item">
+              <div class="feature-icon green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              </div>
+              <div>
+                <h4>معايير أمان ونظافة عالية</h4>
+                <p>مرافق معقمة يومياً ومجهزة بأحدث وسائل السلامة لحماية أطفالنا في كل لحظة.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#programs" class="btn-primary">تعرّف على برامجنا التعليمية</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="programs-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag orange">برامجنا التعليمية</span>
+          <h2>برامج مصممة لكل مرحلة <span>من مراحل نمو طفلك</span></h2>
+          <p>نقدم مسارات تعليمية وترفيهية متوازنة تراعي الفروق الفردية وتلبي احتياجات كل فئة عمرية بأسلوب تفاعلي شيّق.</p>
+        </div>
+
+        <div class="programs-grid">
+          <div class="program-card">
+            <div class="program-top">
+              <div class="program-icon pink">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </div>
+              <span class="age-badge">٣ أشهر – سنة ونصف</span>
+            </div>
+            <h3>قسم الرضّع والحضانة</h3>
+            <p>رعاية فائقة واهتمام فردي في بيئة هادئة وآمنة تحاكي دفء المنزل، مع أنشطة تحفيز حسي وحركي لطيفة.</p>
+            <ul class="program-list">
+              <li>متابعة يومية للتغذية والنوم</li>
+              <li>تمارين تنمية الحواس والانتباه</li>
+              <li>نسبة إشراف عالية لكل طفل</li>
+            </ul>
+            <a href="#contact" class="program-link">
+              <span>سجّل في هذا البرنامج</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="program-card featured">
+            <div class="program-top">
+              <div class="program-icon orange">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <span class="age-badge">سنة ونصف – ٣ سنوات</span>
+            </div>
+            <h3>مرحلة الاستكشاف واللعب</h3>
+            <p>تنمية المهارات اللغوية والاجتماعية عبر اللعب الموجّه، القصص التفاعلية، والأنشطة الفنية اليدوية.</p>
+            <ul class="program-list">
+              <li>تطوير النطق والتواصل الاجتماعي</li>
+              <li>أنشطة الفنون والتشكيل الحر</li>
+              <li>بناء الاستقلالية والثقة بالنفس</li>
+            </ul>
+            <a href="#contact" class="program-link">
+              <span>سجّل في هذا البرنامج</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="program-card">
+            <div class="program-top">
+              <div class="program-icon sky">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              </div>
+              <span class="age-badge">٣ سنوات – ٥ سنوات</span>
+            </div>
+            <h3>مرحلة التمهيدي والإعداد</h3>
+            <p>تأسيس متكامل للحروف والأرقام باللغتين العربية والإنجليزية، وتعزيز التفكير الإبداعي والعمل الجماعي.</p>
+            <ul class="program-list">
+              <li>مبادئ القراءة والكتابة والحساب</li>
+              <li>تجارب علمية مبسطة وممتعة</li>
+              <li>تهيئة شاملة لمرحلة المدرسة</li>
+            </ul>
+            <a href="#contact" class="program-link">
+              <span>سجّل في هذا البرنامج</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag green">لماذا هابي هيف؟</span>
+          <h2>مميزات تجعلنا الخيار الأول <span>لكل أب وأم</span></h2>
+          <p>نلتزم بتقديم أعلى معايير الجودة والعناية لنضمن لطفلك بيئة متكاملة تدعم نموه النفسي والجسدي والذهني.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon-box pink">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+            </div>
+            <h3>كاميرات مراقبة مباشرة</h3>
+            <p>اطمئن على طفلك في كل لحظة من خلال نظام بث مرئي آمن ومباشر طوال ساعات الدوام.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon-box green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+            </div>
+            <h3>وجبات صحية وموازنة</h3>
+            <p>نعد وجبات طازجة وغنية بالعناصر الغذائية المناسبة لكل فئة عمرية بإشراف أخصائية تغذية.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon-box sky">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>دوام مرن وخيارات ضيافة</h3>
+            <p>ساعات استقبال واسعة وخيارات ضيافة صباحية ومسائية تناسب أوقات عمل أولياء الأمور.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon-box orange">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
+            </div>
+            <h3>أنشطة ترفيهية ومهارية</h3>
+            <p>برامج غنية بالأنشطة الحركية، الفنون اليدوية، والمسابقات الذهنية لتفريغ طاقات الأطفال الإبداعية.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card-container">
+  <!-- Row 1: Address & Info Cards + Google Map Side-by-Side -->
+  <div class="contact-top-row">
+    <div class="contact-info">
+      <span class="section-tag pink">تواصل معنا</span>
+      <h2>يسعدنا تواصلكم <span>وزيارتكم</span></h2>
+      <p class="contact-lead">
+        فريقنا جاهز للإجابة على جميع استفساراتكم وحجز موعد زيارة تعريفية للتعرف على مرافق الحضانة.
+      </p>
+
+      <div class="info-cards-list">
+        <div class="info-card">
+          <div class="info-icon orange">
+            <!-- Location Icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div>
+            <h4>العنوان</h4>
+            <p>حي المروج، الرياض</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon sky">
+            <!-- Phone Icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <div>
+            <h4>رقم التواصل</h4>
+            <p dir="ltr">+966 50 000 0000</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon green">
+            <!-- Clock Icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div>
+            <h4>ساعات العمل</h4>
+            <p>الأحد – الخميس: 6:30 ص – 5:00 م</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-map-wrapper">
+      <iframe
+        class="contact-map"
+        title="موقع حضانة هابي هيف في حي المروج، الرياض"
+        src="https://www.google.com/maps?q=Al+Muruj,+Riyadh,+Saudi+Arabia&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <!-- Row 2: Separated Styled Submit Request Form -->
+  <div class="contact-form-wrapper">
+    <div class="form-header">
+      <span class="section-tag orange">احجز مقعد طفلك</span>
+      <h3>أرسل طلب تسجيل أو زيارة</h3>
+      <p>املأ البيانات التالية وسيتواصل معك فريق القبول خلال ساعات العمل.</p>
+    </div>
+
+    <form class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="parentName">اسم ولي الأمر</label>
+          <div class="input-with-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <input type="text" id="parentName" placeholder="أدخل الاسم الكامل" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="parentPhone">رقم الجوال</label>
+          <div class="phone-wrapper" dir="ltr">
+            <span class="country-code">+966</span>
+            <input type="tel" id="parentPhone" placeholder="50 000 0000" required />
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="childAge">الفئة العمرية للطفل</label>
+          <div class="input-with-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+            <select id="childAge" required>
+              <option value="" disabled selected>اختر الفئة العمرية</option>
+              <option value="infant">الرضّع (شهرين – سنة)</option>
+              <option value="toddler">الدارجون (سنة – سنتين)</option>
+              <option value="preschool">التمهيدي المبكر (2 – 4 سنوات)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="visitType">نوع الطلب</label>
+          <div class="input-with-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            <select id="visitType" required>
+              <option value="register">تسجيل طفل جديد</option>
+              <option value="visit">حجز زيارة تعريفية</option>
+              <option value="inquiry">استفسار عام</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="message">ملاحظات إضافية (اختياري)</label>
+        <div class="input-with-icon textarea-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <textarea id="message" rows="3" placeholder="اكتب أي تفاصيل أو استفسارات حول طفلك..."></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-primary form-submit-btn">إرسال الطلب الآن</button>
+    </form>
+  </div>
+</div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag sky">الأسئلة الشائعة</span>
+          <h2>إجابات واضحة لأبرز <span>استفسارات أولياء الأمور</span></h2>
+          <p>جمعنا لكم أهم الأسئلة المتكررة حول نظام الحضانة، شروط التسجيل، والبرامج اليومية لنضمن راحتكم واطمئنانكم.</p>
+        </div>
+
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>ما هي أوقات العمل الرسمية وخيارات الضيافة المرنة؟</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              <p>تبدأ ساعات العمل الرسمية والاستقبال من الأحد إلى الخميس من الساعة ٦:٣٠ صباحاً وحتى الساعة ٥:٠٠ مساءً. كما توفر الحضانة خيارات ضيافة صباحية ومسائية ممتدة لتناسب أوقات عمل أولياء الأمور.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>هل تتوفر كاميرات مراقبة مباشرة لأولياء الأمور؟</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              <p>نعم، نوفر نظام بث مرئي آمن ومباشر يتيح لأولياء الأمور الاطمئنان على أطفالهم ومتابعة أنشطتهم طوال ساعات الدوام بكل سهولة وخصوصية تامة.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>ما هي الفئات العمرية التي تستقبلها الحضانة؟</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              <p>نستقبل الأطفال من عمر ٣ أشهر وحتى ٥ سنوات، ومقسمون على أقسام مدروسة تشمل: قسم الرضّع، مرحلة الاستكشاف واللعب، ومرحلة التمهيدي والإعداد للمدرسة.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>كيف يتم إعداد الوجبات الغذائية للأطفال؟</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              <p>نعد وجبات طازجة وصحية يومياً غنية بالعناصر الغذائية الأساسية المناسبة لكل فئة عمرية، وذلك بإشراف مباشر من أخصائية تغذية معتمدة لضمان نمو صحي ومتوازن.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="/images/logo.png" alt="شعار هابي هيف">
+          <div class="logo-text">
+            <span class="brand-name">هابي هيف</span>
+            <span class="brand-sub">حضانة ومركز أطفال</span>
+          </div>
+        </a>
+        <p>بيئة تربوية وتعليمية متكاملة تمنح طفلك الرعاية والحب والبداية الأمثل نحو المستقبل.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#">الرئيسية</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#programs">برامجنا</a></li>
+          <li><a href="#features">مميزاتنا</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-hours">
+        <h4>ساعات العمل والتواصل</h4>
+        <div class="footer-contact-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          <span>الأحد – الخميس: ٦:٣٠ ص – ٥:٠٠ م</span>
+        </div>
+        <div class="footer-contact-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span dir="ltr">+966 50 000 0000</span>
+        </div>
+        <div class="footer-contact-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span>حي المروج، الرياض</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>جميع الحقوق محفوظة © ٢٠٢٦ حضانة هابي هيف.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</button>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
